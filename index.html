@@ -48,13 +48,14 @@
   <!-- Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============ ICON SPRITE (Lucide-style, reused via <use>) ============ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -107,427 +108,258 @@
     </defs>
   </svg>
 
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ NAVBAR ============ -->
+  <!-- Loftie, the Nexloft mascot (reused via <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="loftie" viewBox="0 0 64 70">
+      <path d="M8 30 32 10l24 20v28a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#1E6FFF"/>
+      <path d="M4 31 32 8l28 23" fill="none" stroke="#FFB020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="24" cy="38" r="5" fill="#fff"/><circle cx="40" cy="38" r="5" fill="#fff"/>
+      <circle cx="25" cy="39" r="2.5" fill="#0A2540"/><circle cx="41" cy="39" r="2.5" fill="#0A2540"/>
+      <path d="M25 48q7 6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M56 40l7-8" stroke="#1E6FFF" stroke-width="5" stroke-linecap="round"/>
+      <path d="M18 62v6M46 62v6" stroke="#1E6FFF" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="logo" aria-label="Nexloft Digital – back to top">
+      <a href="#top" class="logo" aria-label="Nexloft Digital – home">
         <svg class="logo-icon" aria-hidden="true"><use href="#logo-mark"/></svg>
         <span class="logo-text"><strong>Nexloft</strong> <span>Digital</span></span>
       </a>
-
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
         <span></span><span></span><span></span>
       </button>
-
       <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#how-it-works">How it works</a></li>
-          <li><a href="#packages">Packages</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contact" class="btn btn-primary btn-sm">Get a Free Quote</a></li>
-        </ul>
+        <a href="#work">Work</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="btn btn-wa btn-sm" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- ============ 1. HERO ============ -->
+    <!-- ============ HERO ============ -->
     <section class="hero" id="top">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy fade-in">
-          <p class="eyebrow">Web design &amp; development · Nigeria</p>
-          <h1>Websites that make your business <span class="text-blue">easy to find</span> and <span class="text-blue">easy to trust.</span></h1>
-          <p class="lead">Nexloft Digital builds fast, mobile-friendly websites for businesses across Nigeria and abroad, so customers can find you on Google, see what you offer and get in touch in seconds.</p>
-          <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary btn-lg">Get a Free Quote
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-            <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              Chat on WhatsApp
-              <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
-            <a href="mailto:hello@nexloftdigital.com.ng" class="btn btn-outline btn-lg">
-              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-              Email Me
-            </a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill">Web design &amp; development · Enugu, Nigeria</p>
+          <h1>Your business, <span class="accent">open online</span> 24/7.</h1>
+          <p class="hero-sub">Nexloft Digital builds fast, mobile-friendly websites for Nigerian businesses, so customers can find you on Google, see your work and message you in seconds.</p>
+          <div class="hero-ctas">
+            <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Start on WhatsApp
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#work" class="btn btn-outline btn-lg">See my work</a>
           </div>
           <ul class="hero-points">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Mobile-first design</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Tested before launch</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Ongoing support</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobile-first</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Tested before launch</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>You own your site</li>
           </ul>
         </div>
 
-        <!-- Decorative illustration: a browser window + phone (no photos) -->
-        <div class="hero-visual fade-in" aria-hidden="true">
-          <div class="mock-browser">
-            <div class="mock-bar"><span></span><span></span><span></span><div class="mock-url">nexloftdigital.com.ng</div></div>
-            <div class="mock-body">
-              <div class="mock-line w60 dark"></div>
-              <div class="mock-line w80"></div>
-              <div class="mock-line w40"></div>
-              <div class="mock-btns"><div class="mock-btn"></div><div class="mock-btn ghost"></div></div>
-              <div class="mock-cards"><div></div><div></div><div></div></div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="scene">
+            <p class="scene-label">From shop front → to phone screen</p>
+            <svg class="scene-bg" viewBox="0 0 440 420" preserveAspectRatio="xMidYMid slice">
+              <circle cx="360" cy="70" r="34" fill="#FFB020"/>
+              <path d="M0 330h440v90H0z" fill="#12355C"/>
+              <rect x="34" y="200" width="150" height="130" rx="6" fill="#1B4A7A"/>
+              <path d="M26 200h166l-12-34H38z" fill="#FFB020"/>
+              <path d="M38 166h28v34H38zM94 166h28v34H94zM150 166h28v34h-28z" fill="#F2F5F9"/>
+              <rect x="60" y="236" width="44" height="94" rx="4" fill="#0F2D4F"/>
+              <rect x="118" y="236" width="48" height="40" rx="4" fill="#8FB8FF"/>
+              <text x="109" y="190" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="13" fill="#0A2540">YOUR SHOP</text>
+            </svg>
+            <div class="phone bob">
+              <span class="phone-notch"></span>
+              <span class="bar grow" style="height:46px;background:#1E6FFF"></span>
+              <span class="bar grow" style="height:8px;width:80%;background:#0A2540"></span>
+              <span class="bar grow" style="height:8px;width:60%;background:#C9D6E6"></span>
+              <span class="phone-row"><span class="bar grow" style="height:44px;background:#E8F0FF"></span><span class="bar grow" style="height:44px;background:#FFF2D6"></span></span>
+              <span class="phone-toast pop">New enquiry!</span>
             </div>
-          </div>
-          <div class="mock-phone">
-            <div class="mock-notch"></div>
-            <div class="mock-line w80 dark"></div>
-            <div class="mock-line w60"></div>
-            <div class="mock-block"></div>
-            <div class="mock-line w80"></div>
-            <div class="mock-btn full"></div>
-          </div>
-          <div class="mock-badge">
-            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
-            <span>Found on Google Maps</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 2. SERVICES ============ -->
-    <section class="section" id="services">
-      <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">Services</p>
-          <h2>Everything your business needs online</h2>
-          <p>From your first website to keeping it fresh every month, one developer handles it all.</p>
-        </header>
-
-        <div class="grid grid-3">
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></div>
-            <h3>Business Website Design &amp; Development</h3>
-            <p>A professional, fast website built around your business, your customers and your goals. It looks great on every screen.</p>
-          </article>
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg></div>
-            <h3>Website Maintenance &amp; Updates</h3>
-            <p>New content, events, photos and prices, kept up to date every month so your site never looks abandoned.</p>
-          </article>
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
-            <h3>Google Business Profile Setup</h3>
-            <p>Show up on Google Search and Google Maps with your hours, location, phone number and a link to your website.</p>
-          </article>
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></div>
-            <h3>Booking &amp; Enquiry Forms</h3>
-            <p>Let customers book appointments, request quotes or send enquiries straight from your website, any time of day.</p>
-          </article>
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-dashboard"/></svg></div>
-            <h3>Custom Web Apps &amp; Dashboards</h3>
-            <p>Tools built for how you work, such as a client portal where customers log in or an admin dashboard to manage your data.</p>
-          </article>
-          <article class="card fade-in">
-            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bug"/></svg></div>
-            <h3>Website QA Testing</h3>
-            <p>Thorough testing across devices and browsers to find broken links, bugs and slow pages before your customers do.</p>
-          </article>
-        </div>
-
-        <!-- What every project includes -->
-        <div class="included fade-in">
-          <h3 class="included-title">Included with every website</h3>
-          <ul class="included-list">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg><div><strong>Fast turnaround</strong><span>Clear timelines and quick progress, without long waits.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-phone-small"/></svg><div><strong>Mobile-friendly</strong><span>Designed for phones first, and great on every screen.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><div><strong>Free SSL</strong><span>The secure padlock in the browser, so visitors know your site is safe.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-key"/></svg><div><strong>You own it</strong><span>Your website and domain belong fully to you.</span></div></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-lifebuoy"/></svg><div><strong>Support</strong><span>Updates and fixes handled quickly when you message me.</span></div></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ RECENT WORK ============ -->
-    <section class="section section-alt" id="work">
-      <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">Recent work</p>
-          <h2>Projects I've built</h2>
-        </header>
-
-        <div class="work-list work-grid">
-          <article class="work-card fade-in">
-            <div class="work-shot">
-              <div class="work-shot-placeholder" aria-hidden="true">
-                <svg class="icon"><use href="#i-external"/></svg>
-                <span>cianadiagnostics.com.ng</span>
-              </div>
-              <img src="images/ciana.png" alt="Screenshot of the Ciana Diagnostics website" loading="lazy" onerror="this.remove()">
-            </div>
-            <div class="work-card-body">
-              <p class="project-label">Client project</p>
-              <h3>Ciana Diagnostics</h3>
-              <p>Diagnostic centre website with patient results portal, secure login and admin dashboard</p>
-              <a href="https://cianadiagnostics.com.ng" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
-                View site <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
-                <span class="visually-hidden">(opens in a new tab)</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="work-card fade-in">
-            <div class="work-shot">
-              <div class="work-shot-placeholder" aria-hidden="true">
-                <svg class="icon"><use href="#i-external"/></svg>
-                <span>anitapuzenyui.org.ng</span>
-              </div>
-              <img src="images/anita.png" alt="Screenshot of the Anita Puzenyui Foundation website" loading="lazy" onerror="this.remove()">
-            </div>
-            <div class="work-card-body">
-              <p class="project-label">Client project</p>
-              <h3>Anita Puzenyui Foundation</h3>
-              <p>NGO website with programmes, news updates and an admin panel for posting</p>
-              <a href="https://anitapuzenyui.org.ng" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
-                View site <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
-                <span class="visually-hidden">(opens in a new tab)</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="work-card fade-in">
-            <div class="work-shot">
-              <div class="work-shot-placeholder" aria-hidden="true">
-                <svg class="icon"><use href="#i-external"/></svg>
-                <span>eastside-dental-clinic.vercel.app</span>
-              </div>
-              <img src="images/dental.png" alt="Screenshot of the dental clinic website" loading="lazy" onerror="this.remove()">
-            </div>
-            <div class="work-card-body">
-              <p class="project-label">Sample project</p>
-              <h3>Dental Clinic Website</h3>
-              <p>12 services, FAQ, appointment form, map and WhatsApp booking</p>
-              <a href="https://eastside-dental-clinic.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
-                View site <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
-                <span class="visually-hidden">(opens in a new tab)</span>
-              </a>
-            </div>
-          </article>
-
-          <article class="work-card fade-in">
-            <div class="work-shot">
-              <div class="work-shot-placeholder" aria-hidden="true">
-                <svg class="icon"><use href="#i-external"/></svg>
-                <span>midori-bakery.vercel.app</span>
-              </div>
-              <img src="images/bakery.png" alt="Screenshot of the bakery website" loading="lazy" onerror="this.remove()">
-            </div>
-            <div class="work-card-body">
-              <p class="project-label">Sample project</p>
-              <h3>Bakery Website</h3>
-              <p>Cake gallery, menu, reviews and WhatsApp ordering</p>
-              <a href="https://midori-bakery.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
-                View site <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
-                <span class="visually-hidden">(opens in a new tab)</span>
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <p class="work-note fade-in">
-          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
-          <span>I've also built websites for other businesses whose names can't be shared because of confidentiality agreements between the client and me.</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ============ 3. WHY A WEBSITE ============ -->
-    <section class="section" id="why">
-      <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">Why it matters</p>
-          <h2>Why your business needs a website</h2>
-          <p>Social media is a good start, but a website is where people decide to trust you.</p>
-        </header>
-
-        <div class="grid grid-3 benefits">
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
-            <div><h3>Customers search before they buy</h3><p>People look you up online before they call, visit or pay. Make sure they find you.</p></div>
-          </div>
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
-            <div><h3>Builds trust</h3><p>A professional website shows you're a real, established business worth choosing.</p></div>
-          </div>
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
-            <div><h3>Open 24/7</h3><p>Your website answers questions and takes enquiries even while you sleep.</p></div>
-          </div>
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
-            <div><h3>Shows up on Google</h3><p>Get found by people searching for what you offer in your area.</p></div>
-          </div>
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-key"/></svg>
-            <div><h3>You own it</h3><p>Unlike a social media page, no algorithm or account ban can take your website away.</p></div>
-          </div>
-          <div class="benefit fade-in">
-            <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
-            <div><h3>All your info in one place</h3><p>Services, prices, location, hours and contact details, all easy to find and easy to share.</p></div>
+            <svg class="loftie bob" viewBox="0 0 64 70"><use href="#loftie"/></svg>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 4. WHO I WORK WITH ============ -->
-    <section class="section section-alt" id="clients">
-      <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">Who I work with</p>
-          <h2>Built for businesses like yours</h2>
-        </header>
-
-        <ul class="industries fade-in">
-          <li><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg>Event planners</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Clinics &amp; labs</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg>Salons &amp; spas</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-utensils"/></svg>Restaurants</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg>Hotels</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>NGOs</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-shirt"/></svg>Fashion brands</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg>Small businesses</li>
-        </ul>
-
-        <p class="industries-note fade-in">…and many other businesses. If your industry isn't listed, I'd still love to help. <a href="#contact">Tell me about your business <span aria-hidden="true">→</span></a></p>
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section class="strip" aria-label="Highlights">
+      <div class="container strip-inner">
+        <span>Found on Google &amp; Google Maps</span>
+        <span>WhatsApp enquiry button on every page</span>
+        <span>Free SSL padlock</span>
+        <span>Website &amp; domain in your name</span>
       </div>
     </section>
 
-    <!-- ============ 5. HOW IT WORKS ============ -->
+    <!-- ============ HOW IT WORKS ============ -->
     <section class="section" id="how-it-works">
       <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">How it works</p>
-          <h2>From idea to live website in 4 simple steps</h2>
-        </header>
-
-        <ol class="steps">
-          <li class="step fade-in">
-            <span class="step-num">1</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
-            <h3>Free consultation</h3>
-            <p>We talk about your business, your customers and what you need. No cost, no pressure.</p>
-          </li>
-          <li class="step fade-in">
-            <span class="step-num">2</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
-            <h3>Design &amp; build</h3>
-            <p>I design and build your site, share progress with you and make changes based on your feedback.</p>
-          </li>
-          <li class="step fade-in">
-            <span class="step-num">3</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg>
-            <h3>Launch</h3>
-            <p>After thorough testing on phones and computers, your website goes live on your own domain.</p>
-          </li>
-          <li class="step fade-in">
-            <span class="step-num">4</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg>
-            <h3>Ongoing support</h3>
-            <p>I keep your site updated, secure and working well so you can focus on running your business.</p>
-          </li>
-        </ol>
+        <p class="eyebrow">How it works</p>
+        <h2>From a WhatsApp message to a live website</h2>
+        <div class="grid grid-4">
+          <div class="card step fade-in"><span class="step-num" style="background:#25D366;color:#073B1E">1</span><h3>Message me</h3><p>A few lines on WhatsApp about your business is enough to start.</p></div>
+          <div class="card step fade-in"><span class="step-num" style="background:#1E6FFF;color:#fff">2</span><h3>We agree the plan</h3><p>Pages, features and price, agreed up front. No surprises.</p></div>
+          <div class="card step fade-in"><span class="step-num" style="background:#FFB020;color:#0A2540">3</span><h3>Watch it grow</h3><p>You get a preview link and see real progress, not a surprise at the end.</p></div>
+          <div class="card step fade-in"><span class="step-num" style="background:#0A2540;color:#fff">4</span><h3>Go live</h3><p>Tested on phones and laptops, then live on your own domain.</p></div>
+        </div>
       </div>
     </section>
 
-    <!-- ============ 6. PACKAGES ============ -->
-    <section class="section section-alt" id="packages">
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
       <div class="container">
-        <header class="section-head fade-in">
-          <p class="eyebrow">Packages</p>
-          <h2>Choose what fits your business</h2>
-          <p>See what's included in each package, then request a quote and I'll get back to you by email.</p>
-        </header>
+        <p class="eyebrow">Recent work</p>
+        <h2>Websites I've built</h2>
+        <div class="grid grid-2">
+          <a class="card work-card fade-in" href="https://cianadiagnostics.com.ng" target="_blank" rel="noopener">
+            <img src="images/ciana.png" alt="Screenshot of the Ciana Diagnostics website" loading="lazy" width="1280" height="800">
+            <div class="work-body"><p class="tag">Client project · Diagnostic centre</p><h3>Ciana Diagnostics</h3><p>Patient results portal, secure login and admin dashboard.</p><span class="visually-hidden">(opens in a new tab)</span></div>
+          </a>
+          <a class="card work-card fade-in" href="https://anitapuzenyui.org.ng" target="_blank" rel="noopener">
+            <img src="images/anita.png" alt="Screenshot of the Anita Puzenyui Foundation website" loading="lazy" width="1280" height="800">
+            <div class="work-body"><p class="tag">Client project · NGO</p><h3>Anita Puzenyui Foundation</h3><p>Programmes, news updates and an admin panel for posting.</p><span class="visually-hidden">(opens in a new tab)</span></div>
+          </a>
+          <a class="card work-card fade-in" href="https://eastside-dental-clinic.vercel.app" target="_blank" rel="noopener">
+            <img src="images/dental.png" alt="Screenshot of the dental clinic sample website" loading="lazy" width="1280" height="800">
+            <div class="work-body"><p class="tag tag-sample">Sample project · Dental clinic</p><h3>Dental Clinic Website</h3><p>Services, FAQ, appointment form and WhatsApp booking.</p><span class="visually-hidden">(opens in a new tab)</span></div>
+          </a>
+          <a class="card work-card fade-in" href="https://midori-bakery.vercel.app" target="_blank" rel="noopener">
+            <img src="images/bakery.png" alt="Screenshot of the bakery sample website" loading="lazy" width="1280" height="800">
+            <div class="work-body"><p class="tag tag-sample">Sample project · Bakery</p><h3>Bakery Website</h3><p>Cake gallery, menu, reviews and WhatsApp ordering.</p><span class="visually-hidden">(opens in a new tab)</span></div>
+          </a>
+        </div>
+        <p class="note">I've also built websites for other businesses whose names can't be shared because of confidentiality agreements.</p>
+      </div>
+    </section>
 
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Everything your business needs online</h2>
+        <div class="grid grid-3">
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-monitor"/></svg><h3>Business websites</h3><p>Fast, professional sites built around your business and your customers.</p></div>
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-calendar"/></svg><h3>Booking &amp; order forms</h3><p>Appointments, quotes and orders, any time of day.</p></div>
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-pin"/></svg><h3>Google Business Profile</h3><p>Show up on Google Search and Maps with your hours, location and number.</p></div>
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-dashboard"/></svg><h3>Portals &amp; dashboards</h3><p>Client logins, results portals and admin panels built for how you work.</p></div>
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-refresh"/></svg><h3>Maintenance &amp; updates</h3><p>Prices, photos and events kept fresh, so your site never looks abandoned.</p></div>
+          <div class="card service fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-bug"/></svg><h3>Website QA testing</h3><p>Bugs, broken links and slow pages found before your customers find them.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <p class="eyebrow">Why it matters</p>
+        <h2>Social media is a start. A website is where people decide to trust you.</h2>
+        <div class="grid grid-3 why-grid">
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-search"/></svg><div><h3>Customers search before they buy</h3><p>People look you up before they call, visit or pay.</p></div></div>
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-shield"/></svg><div><h3>Builds trust</h3><p>A proper website shows you're a real, established business.</p></div></div>
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-clock"/></svg><div><h3>Open 24/7</h3><p>Your site answers questions and takes enquiries while you sleep.</p></div></div>
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-pin"/></svg><div><h3>Shows up on Google</h3><p>Get found by people searching for what you offer nearby.</p></div></div>
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-key"/></svg><div><h3>You own it</h3><p>No algorithm or account ban can take your website away.</p></div></div>
+          <div class="why fade-in"><svg class="icon icon-badge" aria-hidden="true"><use href="#i-layers"/></svg><div><h3>All your info in one place</h3><p>Services, location, hours and contacts, easy to share.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO ============ -->
+    <section class="section section-tight" id="who">
+      <div class="container">
+        <p class="eyebrow">Who I work with</p>
+        <h2>Built for businesses like yours</h2>
+        <ul class="chips">
+          <li>Event planners</li><li>Clinics &amp; labs</li><li>Salons &amp; spas</li><li>Restaurants</li><li>Bakeries &amp; cafés</li><li>Hotels</li><li>NGOs</li><li>Schools</li><li>Fashion brands</li><li>Small businesses</li>
+        </ul>
+        <p class="note">Not on the list? <a href="#contact">Tell me about your business →</a></p>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGES ============ -->
+    <section class="section" id="packages">
+      <div class="container">
+        <p class="eyebrow">Packages</p>
+        <h2>Choose what fits your business</h2>
         <div class="grid grid-3 packages">
-          <article class="package fade-in">
+          <div class="card package fade-in">
             <h3>Starter</h3>
-            <p class="package-sub">For new businesses that need a professional presence fast.</p>
-            <ul class="checklist">
+            <p>For new businesses that need a professional presence fast.</p>
+            <ul class="checks">
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>One-page, mobile-friendly website</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Services, about &amp; contact sections</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Click-to-call &amp; email buttons</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Click-to-call, WhatsApp &amp; email buttons</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Contact form</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Basic SEO setup</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Free SSL (secure padlock)</li>
             </ul>
-            <a href="#contact" class="btn btn-outline btn-block" data-package="Starter">Request a quote</a>
-          </article>
-
-          <article class="package package-featured fade-in">
-            <span class="badge">Most popular</span>
+            <a href="#contact" class="btn btn-outline btn-block" data-package="Starter">Ask for a quote</a>
+          </div>
+          <div class="card package package-featured fade-in">
+            <p class="badge">Most popular</p>
             <h3>Business</h3>
-            <p class="package-sub">For growing businesses that want to be found and trusted.</p>
-            <ul class="checklist">
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Multi-page website (up to 5 pages)</li>
+            <p>For growing businesses that want to be found and trusted.</p>
+            <ul class="checks">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Up to 5 pages</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Custom design matched to your brand</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Booking or enquiry form</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Google Business Profile setup</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>On-page SEO &amp; speed optimisation</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Full QA testing before launch</li>
             </ul>
-            <a href="#contact" class="btn btn-primary btn-block" data-package="Business">Request a quote</a>
-          </article>
-
-          <article class="package fade-in">
+            <a href="#contact" class="btn btn-primary btn-block" data-package="Business">Ask for a quote</a>
+          </div>
+          <div class="card package fade-in">
             <h3>Business + Maintenance</h3>
-            <p class="package-sub">Everything in Business, plus ongoing care every month.</p>
-            <ul class="checklist">
+            <p>Everything in Business, plus ongoing care every month.</p>
+            <ul class="checks">
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Everything in the Business package</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Monthly content updates (events, photos, prices)</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Regular checks for bugs &amp; broken links</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Google Business Profile updates</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Priority email support</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Priority support</li>
             </ul>
-            <a href="#contact" class="btn btn-outline btn-block" data-package="Business + Maintenance">Request a quote</a>
-          </article>
+            <a href="#contact" class="btn btn-outline btn-block" data-package="Business + Maintenance">Ask for a quote</a>
+          </div>
         </div>
-
-        <p class="packages-note fade-in">Every business is different. Send me an email and we'll agree on a price that fits what you need.</p>
+        <p class="note center">Every business is different. Message me and we'll agree on a price that fits what you need.</p>
       </div>
     </section>
 
-    <!-- ============ 7. ABOUT ============ -->
+    <!-- ============ ABOUT ============ -->
     <section class="section" id="about">
-      <div class="container about">
-        <div class="about-mark fade-in" aria-hidden="true">
-          <svg class="about-logo"><use href="#logo-mark"/></svg>
-        </div>
-        <div class="about-copy fade-in">
-          <p class="eyebrow">About</p>
-          <h2>Hi, I'm Bruno 👋</h2>
-          <p>I'm the founder of Nexloft Digital, a web developer and QA specialist based in Nigeria. I build fast, mobile-friendly websites that help businesses get found online and win their customers' trust.</p>
-          <p>My QA background means I don't just build your site, I test it properly before launch. Every page, form and button is checked on phones and computers so your customers get a smooth experience from day one. I work with clients across Nigeria and abroad, and I'm always just an email away.</p>
-          <div class="about-links">
-            <a href="https://github.com/dfw-web" class="btn btn-outline" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View my GitHub
-            </a>
-            <a href="#contact" class="btn btn-primary">Let's work together</a>
+      <div class="container">
+        <div class="card about fade-in">
+          <svg class="about-mascot" viewBox="0 0 64 70" aria-hidden="true"><use href="#loftie"/></svg>
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>Hi, I'm Bruno</h2>
+            <p>I'm the founder of Nexloft Digital, a web developer and QA specialist based in Enugu. I build fast, mobile-friendly websites that help businesses get found online and win their customers' trust.</p>
+            <p>My QA background means I don't just build your site, I test it properly. Every page, form and button is checked on phones and computers before launch, so your customers get a smooth experience from day one. I work with clients across Nigeria and abroad.</p>
+            <a href="https://github.com/dfw-web" class="link-arrow" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>View my GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 8. FAQ ============ -->
-    <section class="section section-alt" id="faq">
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
       <div class="container container-narrow">
-        <header class="section-head fade-in">
-          <p class="eyebrow">FAQ</p>
-          <h2>Frequently asked questions</h2>
-        </header>
-
-        <div class="faq fade-in">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
           <div class="faq-item">
             <h3><button class="faq-q" aria-expanded="false" aria-controls="faq1" id="faq1-btn">How long does it take to build a website?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button></h3>
             <div class="faq-a" id="faq1" role="region" aria-labelledby="faq1-btn" hidden>
@@ -580,31 +412,21 @@
       </div>
     </section>
 
-    <!-- ============ 9. CONTACT ============ -->
+    <!-- ============ CONTACT ============ -->
     <section class="section" id="contact">
-      <div class="container contact">
-        <div class="contact-info fade-in">
-          <p class="eyebrow">Contact</p>
-          <h2>Let's build your website</h2>
-          <p>Tell me a little about your business and what you need. I'll get back to you with ideas and a free quote, usually within 24 hours.</p>
-
-          <div class="contact-buttons">
-            <a href="mailto:hello@nexloftdigital.com.ng" class="contact-link">
-              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
-              <span><small>Email</small>hello@nexloftdigital.com.ng</span>
-            </a>
-            <a href="tel:+2349133534374" class="contact-link">
-              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-              <span><small>Phone</small>09133534374</span>
-            </a>
-            <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="contact-link" target="_blank" rel="noopener">
-              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
-              <span><small>WhatsApp</small>0905 267 0685</span>
-              <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
+      <div class="container">
+        <div class="contact-wrap">
+          <div class="contact-info">
+            <svg class="contact-mascot bob" viewBox="0 0 64 70" aria-hidden="true"><use href="#loftie"/></svg>
+            <h2>Let's build your website</h2>
+            <p>Tell me about your business and what you need. I'll get back to you with ideas and a free quote, usually within 24 hours.</p>
+            <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="btn btn-wa btn-lg" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat on WhatsApp · 0905 267 0685</a>
+            <ul class="contact-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+2349133534374">Call 0913 353 4374</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:hello@nexloftdigital.com.ng">hello@nexloftdigital.com.ng</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Enugu · serving clients across Nigeria and abroad</li>
+            </ul>
           </div>
-          <p class="contact-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Nigeria · Serving clients across Nigeria and abroad</p>
-        </div>
 
         <!-- Contact form powered by FormSubmit (https://formsubmit.co).
              The action URL uses FormSubmit's random code for hello@nexloftdigital.com.ng, so the address isn't exposed here.
@@ -659,16 +481,17 @@
             <label for="message">Message <span aria-hidden="true">*</span></label>
             <textarea id="message" name="message" rows="5" placeholder="Tell me about your business and what you'd like your website to do." required></textarea>
           </div>
-          <p class="form-note">Fields marked * are required.</p>
+          <p class="form-note">Fields marked * are required. Prefer WhatsApp? Use the green button above.</p>
           <p class="form-note form-wait">Sending can take a few seconds, so please don't close the page or click twice. You'll get a confirmation email once your message has been received.</p>
           <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">Send message</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- ============ 10. FOOTER ============ -->
+  <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
@@ -677,9 +500,6 @@
           <span class="logo-text"><strong>Nexloft</strong> <span>Digital</span></span>
         </a>
         <p>Websites that make your business easy to find and easy to trust.</p>
-        <a href="https://github.com/dfw-web" class="footer-social" target="_blank" rel="noopener" aria-label="Nexloft Digital on GitHub">
-          <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
-        </a>
       </div>
       <nav aria-label="Footer navigation">
         <h3>Quick links</h3>
@@ -697,9 +517,9 @@
         <h3>Get in touch</h3>
         <ul>
           <li><a href="mailto:hello@nexloftdigital.com.ng">hello@nexloftdigital.com.ng</a></li>
-          <li>Phone: <a href="tel:+2349133534374">09133534374</a></li>
+          <li>Phone: <a href="tel:+2349133534374">0913 353 4374</a></li>
           <li>WhatsApp: <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" target="_blank" rel="noopener">0905 267 0685</a></li>
-          <li>Nigeria</li>
+          <li>Enugu, Nigeria</li>
         </ul>
       </div>
     </div>
@@ -708,7 +528,6 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp button -->
   <a href="https://wa.me/2349052670685?text=Hi%20Bruno%2C%20I%27d%20like%20a%20website%20for%20my%20business" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)">
     <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
   </a>
