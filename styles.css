@@ -172,6 +172,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .work-body h3 { margin-bottom: 6px; }
 .tag { margin: 0 0 6px; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--blue-dark); }
 .tag-sample { color: #8A5A00; }
+.tag-product { color: #0F7A6B; }
+.work-link { display: inline-block; margin-top: 10px; font-weight: 700; color: var(--blue-dark); }
+.work-card-wide { grid-column: 1 / -1; }
+@media (min-width: 900px) {
+  .work-card-wide { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; }
+  .work-card-wide img { height: 100%; border-bottom: 0; border-right: 1px solid var(--border); }
+  .work-card-wide .work-body { padding: 32px 36px; }
+  .work-card-wide h3 { font-size: 1.6rem; }
+}
 .note { margin-top: 22px; color: var(--muted); }
 .note.center { text-align: center; }
 
